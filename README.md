@@ -7,9 +7,9 @@ Companion codebase for research manuscript:
 
 ## 1. Repository Files
 
-* `fokker_plank_coupled_solver_1D.py`: Core numerical solver engine implementing the coupled fokker-plank system using an operator-splitting scheme and MPDATA advective transport algorithm.
-* `fokker_plank_coupled_plot.py`: Post-processing visualization script to display static initial/final probability distribution profiles and diagnostic.
-* `fokker_plank_coupled_animated_plot.py`: Interactive visualization script generating real-time animations of the temporal evolution of all coupled probability sectors.
+* `fokker_planck_coupled_solver_1D.py`: Core numerical solver engine implementing the coupled fokker-plank system using an operator-splitting scheme and MPDATA advective transport algorithm.
+* `fokker_planck_coupled_plot.py`: Post-processing visualization script to display static initial/final probability distribution profiles and diagnostic.
+* `fokker_planck_coupled_animated_plot.py`: Interactive visualization script generating real-time animations of the temporal evolution of all coupled probability sectors.
 
 ---
 
